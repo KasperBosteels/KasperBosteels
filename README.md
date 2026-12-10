@@ -16,7 +16,6 @@
 
 - 🦀 Currently deep into **Rust** (and Tauri) for tools that need to be fast and correct
 - 🏡 Home-lab tinkerer: Home Assistant, Docker, a media stack and an AI voice assistant
-- 🤖 Runs a chaotic Discord bot with an LLM personality
 - 🎓 Graduate in programming, still learning something new every week
 - 🇧🇪 Based in Belgium
 
