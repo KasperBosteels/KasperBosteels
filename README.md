@@ -8,6 +8,9 @@
   <img src="https://komarev.com/ghpvc/?username=KasperBosteels&style=for-the-badge&color=3fb950&label=PROFILE+VIEWS" alt="views" />
 </p>
 
+<img src="assets/mandelbrot.png" width="360" alt="Mandelbrot set, rendered in Python" />
+<br/><sub><i>z → z² + c. Rendered in 20 lines of Python.</i></sub>
+
 </div>
 
 ---
