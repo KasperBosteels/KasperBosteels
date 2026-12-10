@@ -44,7 +44,6 @@
 | [**Little Korean Rice Cooker**](https://github.com/KasperBosteels/Little_Korean_Rice_Cooker) | My Discord bot, built on slow days to keep busy. | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
 | [**ha-resource-reporter**](https://github.com/KasperBosteels/ha-resource-reporter) | Small Rust app that sends system telemetry to Home Assistant over MQTT. | ![Rust](https://img.shields.io/badge/-Rust-000?logo=rust) |
 | [**truth-notifier**](https://github.com/KasperBosteels/truth-notifier) | Watches for new posts and pushes notifications into the smart home. | ![Rust](https://img.shields.io/badge/-Rust-000?logo=rust) |
-| [**Auroboros**](https://github.com/KasperBosteels/Auroboros) | Discord bot for experimenting with AI image recognition. | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) |
 
 ## 📊 GitHub stats
 
